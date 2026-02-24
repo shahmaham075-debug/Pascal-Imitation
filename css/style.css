@@ -12,6 +12,22 @@
     --transition: all 0.3s ease;
 }
 
+.bg-primary-blue {
+    background-color: var(--primary-blue) !important;
+}
+
+.bg-gold {
+    background-color: var(--gold) !important;
+}
+
+.text-gold {
+    color: var(--gold) !important;
+}
+
+.text-primary-blue {
+    color: var(--primary-blue) !important;
+}
+
 body {
     font-family: 'Lato', sans-serif;
     color: #333;
@@ -98,11 +114,40 @@ h4,
     color: var(--gold);
 }
 
+/* Button Interaction - Click Border Effect */
+.btn:focus,
+.btn:active {
+    outline: none !important;
+    box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.4) !important;
+    /* Gold glow border */
+    border-color: var(--gold) !important;
+    transform: translateY(1px);
+    transition: all 0.1s ease-in-out;
+}
+
+.btn-gold:focus,
+.btn-gold:active {
+    box-shadow: 0 0 0 3px rgba(0, 35, 102, 0.3) !important;
+    /* Blue glow for gold buttons */
+}
+
+/* Card Interaction */
+.jewellery-card:active {
+    transform: scale(0.98);
+    transition: transform 0.1s ease;
+}
+
+@media (max-width: 768px) {
+    .hero-section h1 {
+        font-size: 2.5rem;
+    }
+}
+
 /* Buttons */
 .btn-gold {
     background-color: var(--gold);
     color: var(--primary-blue);
-    border: none;
+    border: solid var(--primary-blue);
     padding: 0.8rem 2rem;
     font-weight: 700;
     text-transform: uppercase;
@@ -234,6 +279,52 @@ footer ul li a:hover {
     border-top: 1px solid rgba(255, 255, 255, 0.1);
     margin-top: 3rem;
     padding-top: 2rem;
+}
+
+/* Luxury Packaging Section */
+.luxury-packaging {
+    background: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), url('https://images.unsplash.com/photo-1549439602-43ebca2327af?q=80&w=2070&auto=format&fit=crop');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    padding: 100px 0;
+    position: relative;
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+}
+
+.luxury-box {
+    background: rgba(252, 248, 238, 0.95);
+    padding: 3rem;
+    max-width: 500px;
+    border-left: 5px solid var(--gold);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+.luxury-box h2 {
+    color: var(--primary-blue);
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+}
+
+.luxury-box p {
+    color: #444;
+    line-height: 1.8;
+    margin-bottom: 0;
+    font-size: 1.1rem;
+}
+
+@media (max-width: 768px) {
+    .luxury-packaging {
+        padding: 60px 0;
+        background-attachment: scroll;
+    }
+
+    .luxury-box {
+        padding: 2rem;
+        margin: 0 15px;
+    }
 }
 
 /* Animations */

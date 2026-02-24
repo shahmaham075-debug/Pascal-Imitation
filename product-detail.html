@@ -9,6 +9,8 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <!-- Bootstrap Icons -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <!-- AOS Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <!-- Custom CSS -->
     <link rel="stylesheet" href="css/style.css">
 </head>
@@ -92,39 +94,30 @@
         <div class="container">
             <h3 class="text-center text-primary-blue mb-5">You May Also Like</h3>
             <div class="row">
-                <div class="col-md-3">
+                <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="100">
                     <div class="card jewellery-card">
-                        <img src="https://images.unsplash.com/photo-1601121141461-9d6647bca1ed?q=80&w=1926&auto=format&fit=crop"
-                            class="card-img-top" alt="Related 1">
-                        <div class="card-body py-2">
-                            <h6 class="card-title mb-0">Emerald Bracelet</h6>
+                        <img src="./images/pendant.jpg" class="card-img-top" alt="Related Product">
+                        <div class="card-body">
+                            <h5 class="card-title">Blue Horizon Pendant</h5>
+                            <a href="product5.html" class="btn btn-outline-gold w-100">View Product</a>
                         </div>
                     </div>
                 </div>
-                <div class="col-md-3">
+                <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="200">
                     <div class="card jewellery-card">
-                        <img src="https://images.unsplash.com/photo-1544450173-8c87c02b3df5?q=80&w=2070&auto=format&fit=crop"
-                            class="card-img-top" alt="Related 2">
-                        <div class="card-body py-2">
-                            <h6 class="card-title mb-0">Solitaire Ring</h6>
+                        <img src="./images/earing.webp" class="card-img-top" alt="Related Product">
+                        <div class="card-body">
+                            <h5 class="card-title">Sparkle Party Earrings</h5>
+                            <a href="product3.html" class="btn btn-outline-gold w-100">View Product</a>
                         </div>
                     </div>
                 </div>
-                <div class="col-md-3">
+                <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="300">
                     <div class="card jewellery-card">
-                        <img src="https://images.unsplash.com/photo-1535632066927-ab0c9739d5c2?q=80&w=1887&auto=format&fit=crop"
-                            class="card-img-top" alt="Related 3">
-                        <div class="card-body py-2">
-                            <h6 class="card-title mb-0">Party Earrings</h6>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-3">
-                    <div class="card jewellery-card">
-                        <img src="https://images.unsplash.com/photo-1611085516893-bc94f30d0611?q=80&w=1887&auto=format&fit=crop"
-                            class="card-img-top" alt="Related 4">
-                        <div class="card-body py-2">
-                            <h6 class="card-title mb-0">Sapphire Pendant</h6>
+                        <img src="./images/ring2.webp" class="card-img-top" alt="Related Product">
+                        <div class="card-body">
+                            <h5 class="card-title">Muse Platinum Ring</h5>
+                            <a href="product4.html" class="btn btn-outline-gold w-100">View Product</a>
                         </div>
                     </div>
                 </div>
@@ -197,6 +190,14 @@
 
     <!-- Bootstrap JS -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- AOS Library -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: true
+        });
+    </script>
     <!-- Custom JS -->
     <script src="js/main.js"></script>
 </body>
